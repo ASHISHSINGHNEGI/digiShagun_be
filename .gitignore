@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# user uploads (local storage)
+uploads/
+
+# misc
+.DS_Store
+*.log
+coverage/
+package-lock.json
