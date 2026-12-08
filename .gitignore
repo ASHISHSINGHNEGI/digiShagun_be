@@ -17,3 +17,4 @@ uploads/
 *.log
 coverage/
 package-lock.json
+bun.lock

@@ -86,7 +86,7 @@ export async function buildApp({ config, db, mailer, logger }: BuildOptions) {
 
   app.get("/health", async () => {
     await db.db.command({ ping: 1 });
-    return { ok: true };
+    return { ok: true, date: (new Date()).toLocaleString() };
   });
 
   await app.register(
